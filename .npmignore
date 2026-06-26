@@ -1,0 +1,23 @@
+# Dev and CI files
+.github/
+.wardex/
+*.test.js
+*.spec.js
+test/
+tests/
+coverage/
+
+# Editor and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs and temp
+*.log
+npm-debug.log*
+.env
+.env.*
+
+# Spec and planning docs
+wardex-spec.md
